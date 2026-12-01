@@ -1,4 +1,4 @@
 # first-demo
 My first Git Repo.
 <br>
-Author - Malaika.
+Author - Malaika Shah.
